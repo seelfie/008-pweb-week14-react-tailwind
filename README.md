@@ -92,8 +92,8 @@ Backend dan frontend adalah dua server terpisah. **Keduanya harus menyala bersam
 ### 1. Clone dan masuk ke project
 
 ```bash
-git clone https://github.com/seelfie/NAMA-REPOSITORI.git
-cd NAMA-REPOSITORI
+git clone  https://github.com/seelfie/008-pweb-week14-react-tailwind.git
+cd 008-pweb-week14-react-tailwind
 ```
 
 ### 2. Siapkan variabel lingkungan
