@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+client/node_modules
+client/dist
+.claude
+.agents
+.windsurf
+skills-lock.json
